@@ -1,10 +1,7 @@
 Welcome to the hello-world wiki!
-## Title
-Here is a title.
+## Hello World! Hello JAVA!
+This project is to meet JAVA at first time.
 
-* list 1
-
->Reference
 
 ```
 public class HelloWorld {
